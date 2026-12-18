@@ -55,3 +55,7 @@ To help identify potential compatibility issues and regressions across different
 - Steps to reproduce the issue, where applicable.
 
 Reports of successful installations and correctly functioning system services are equally valuable in assessing compatibility and stability across devices.
+
+## Credits
+
+Coming...
