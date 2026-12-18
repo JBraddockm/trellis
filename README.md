@@ -4,6 +4,8 @@ Trellis brings system-wide TLS 1.3 support and OAuth2 account integration to Bla
 
 The project aims to restore compatibility with modern web services and email providers while preserving existing operating system functionality.
 
+![Trellis Device Setup](screenshot-device-setup.png)
+
 Trellis is currently in the testing phase. Given the scope of the system-level changes, extensive testing across different BlackBerry 10 devices and OS versions is required to ensure stability and compatibility.
 
 ## Installation and Important Notes
